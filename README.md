@@ -112,3 +112,7 @@ task excalidraw   # rebuild the Excalidraw bundle, needs Node.js
 [design.md](design.md) describes the architecture, storage format and limitations.
 
 Releases are tagged on every merge to `main` and push multi-arch images to `docker.io/<DOCKERHUB_USERNAME>/notely`; the workflow needs the repository variable `DOCKERHUB_USERNAME` and the secret `DOCKERHUB_TOKEN`. Each push to a pull request also pushes a dev image tagged `<release>-dev-<commit>`.
+
+## License
+
+Notely is released under the [MIT License](LICENSE). Third-party files keep their own licenses: the bundles in [`cmd/notely-server/web/excalidraw`](cmd/notely-server/web/excalidraw) and [`cmd/notely-server/web/mermaid`](cmd/notely-server/web/mermaid), and the Material Icons (Apache-2.0) in [`cmd/notely-server/icons.go`](cmd/notely-server/icons.go) and [`cmd/notely-server/web/icon.svg`](cmd/notely-server/web/icon.svg).
