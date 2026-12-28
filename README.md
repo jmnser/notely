@@ -115,4 +115,4 @@ Releases are tagged on every merge to `main` and push multi-arch images to `dock
 
 ## License
 
-Notely is released under the [MIT License](LICENSE). The bundled third-party files in `cmd/notely-server/web/excalidraw` and `cmd/notely-server/web/mermaid` keep their own licenses.
+Notely is released under the [MIT License](LICENSE). Third-party files keep their own licenses: the bundles in [`cmd/notely-server/web/excalidraw`](cmd/notely-server/web/excalidraw) and [`cmd/notely-server/web/mermaid`](cmd/notely-server/web/mermaid), and the Material Icons (Apache-2.0) in [`cmd/notely-server/icons.go`](cmd/notely-server/icons.go) and [`cmd/notely-server/web/icon.svg`](cmd/notely-server/web/icon.svg).
